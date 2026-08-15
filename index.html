@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>ale</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="thought">
+            <span>Vrei să ieșim?</span>
+        </div>
+
+
+        <div class="date-content">
+
+            <img
+                src="assets/cat.png"
+                alt="Pisica"
+                class="cat"
+            >
+
+
+            <div class="planning">
+
+                <!-- ACTIVITATE -->
+
+                <div class="planning-step step-activity">
+
+                    <h2>Ce facem?</h2>
+
+                    <p>
+                        Unde ai vrea sa mergem?
+                    </p>
+
+                    <input
+                        type="text"
+                        id="activityInput"
+                        placeholder="Ex: mergem la film..."
+                    >
+
+                    <button class="continue activityContinue">
+                        Continuă.
+                    </button>
+
+                </div>
+
+
+                <!-- DATA -->
+
+                <div class="planning-step step-date">
+
+                    <h2>Când? 📅</h2>
+
+                    <p>
+                        Alege o zi pentru întâlnire.
+                    </p>
+
+                    <input
+                        type="date"
+                        id="dateInput"
+                        min="2026-01-01"
+                        max="2026-12-31"
+                    >
+
+                    <button class="continue dateContinue">
+                        Continuă.
+                    </button>
+
+                </div>
+
+
+                <!-- ORA -->
+
+                <div class="planning-step step-time">
+
+                    <h2>La ce oră? 🕐</h2>
+
+                    <p>
+                        Alege ora.
+                    </p>
+
+                    <input
+                        type="time"
+                        id="timeInput"
+                    >
+
+                    <button class="continue timeContinue">
+                        Continuă.
+                    </button>
+
+                </div>
+
+
+                <!-- CONFIRMARE -->
+
+                <div class="planning-step step-confirm">
+
+                    <h2>Perfect.</h2>
+
+                    <p class="summary"></p>
+
+                    <button class="confirm">
+                        Confirmă întâlnirea.
+                    </button>
+
+                </div>
+
+
+                <!-- ECRAN FINAL -->
+
+                <div class="final-screen">
+
+                    <div class="final-heart">
+                        💕
+                    </div>
+
+                    <h2>
+                        Perfect!
+                    </h2>
+
+                    <p>
+                        Abia aștept să ieșim!
+                    </p>
+
+                    <div class="final-details">
+
+                        <div class="final-detail">
+                            🎀
+                            <span id="finalActivity">
+                                -
+                            </span>
+                        </div>
+
+                        <div class="final-detail">
+                            📅
+                            <span id="finalDate">
+                                -
+                            </span>
+                        </div>
+
+                        <div class="final-detail">
+                            🕐
+                            <span id="finalTime">
+                                -
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="final-message">
+                        Ne vedem atunci ❤️
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="buttons">
+
+            <button class="yes">
+                Da
+            </button>
+
+            <button class="no">
+                Nu
+            </button>
+
+            <button class="plan">
+                Planifică întâlnirea 
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
